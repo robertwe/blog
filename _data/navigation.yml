@@ -5,8 +5,6 @@ main:
     url: /
   - title: "Archives"
     url: /archives/
-  - title: "Stats"
-    url: /stats/
   - title: "Contact"
     url: /contact/
   - title: "About"

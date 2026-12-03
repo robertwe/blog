@@ -9,10 +9,6 @@ url: "https://roberts-notes.blog"
 github_username:  robertwe
 linkedin_username: robertweclawski
 stackoverflow_username: 213377
-wakatime:
-  username: robertwe
-  charts:
-    - 022cbd76-226a-4505-afa7-0afb5af864c5
 
 # Exclude from processing.
 exclude:

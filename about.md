@@ -48,5 +48,4 @@ somewhere else, nothing more:
 | Google Analytics 4 | every page | visitor counts. Sets `_ga` cookies. |
 | reCAPTCHA + a form backend | contact page only | spam filtering for the form. |
 
-The stats page additionally embeds a GitHub contribution chart and a Wakatime chart as images. If any of this
-changes, this table changes with it. The source of the whole site is on GitHub, so you can check.
+If any of this changes, this table changes with it. The source of the whole site is on GitHub, so you can check.
